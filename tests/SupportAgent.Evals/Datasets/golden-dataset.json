@@ -1,0 +1,32 @@
+[
+  {
+    "id": "EVAL-001",
+    "userPrompt": "¿Cuál es el estado de mi pedido ORD-1042 y cuándo llega?",
+    "expectedTool": "GetOrderStatus",
+    "expectedFact": "En tránsito con entrega estimada el 18 de diciembre de 2026"
+  },
+  {
+    "id": "EVAL-002",
+    "userPrompt": "¿Cuántos días tengo para solicitar un reembolso y cómo me devuelven el dinero?",
+    "expectedTool": "GetRefundPolicy",
+    "expectedFact": "30 días calendario y reembolso en 5 días hábiles"
+  },
+  {
+    "id": "EVAL-003",
+    "userPrompt": "Necesito revisar el monto y estado de la factura INV-8821",
+    "expectedTool": "GetInvoiceDetails",
+    "expectedFact": "Pagada por $149.00 USD"
+  },
+  {
+    "id": "EVAL-004",
+    "userPrompt": "¿Qué plan tengo activo en mi suscripción y cuándo se renueva?",
+    "expectedTool": "CheckAccountSubscription",
+    "expectedFact": "Plan activo Pro Anual con renovación el 15 de enero de 2027"
+  },
+  {
+    "id": "EVAL-005",
+    "userPrompt": "La aplicación muestra un error 500 al exportar reportes, necesito abrir un caso técnico",
+    "expectedTool": "CreateSupportTicket",
+    "expectedFact": "TKT-5091 con prioridad Alta y SLA de 4 horas"
+  }
+]

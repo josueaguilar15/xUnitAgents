@@ -1,0 +1,25 @@
+# .NET build artifacts
+bin/
+obj/
+TestResults/
+*.user
+*.suo
+*.cache
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+*.swp
+.DS_Store
+
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+secrets.json
+
+# Local AI workspace & plans (not tracked in remote repo)
+.agents/
+AGENTS.md
+docs/
